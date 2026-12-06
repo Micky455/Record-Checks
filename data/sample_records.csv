@@ -1,0 +1,13 @@
+﻿record_id,group_name,status,score
+1,group_a,ok,82
+2,group_a,ok,91
+3,group_a,missing,
+4,group_a,ok,76
+5,group_b,ok,88
+6,group_b,invalid,-5
+7,group_b,ok,79
+8,group_b,ok,84
+9,group_c,missing,
+10,group_c,ok,93
+11,group_c,ok,67
+12,group_c,ok,80
